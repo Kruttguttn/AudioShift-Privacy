@@ -24,4 +24,4 @@ AudioShift does not use third-party analytics, advertising SDKs, or external dat
 
 ## Contact
 
-If you have questions about this privacy policy, contact: Flasnesm@gmail.com
+If you have questions about this privacy policy, contact: Audio1Shift@gmail.com
